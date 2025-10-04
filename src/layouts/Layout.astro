@@ -1,0 +1,53 @@
+---
+const { title } = Astro.props;
+import '../style/global.css'
+
+import Navbar from "../components/Navbar.astro";
+import Navbarbottom from "../components/Navbar.svelte";
+
+
+const description = "Kerala Startup Mission is the central agency of the Government of Kerala for entrepreneurship development and incubation activities in Kerala, India.";
+const url = "https://startupmission.kerala.gov.in/";
+
+---
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.png">
+    <title>Medtech Ideathon 2025</title>
+    <meta name="description" content="">
+    <link rel="stylesheet" href="/assets/css/plugins/plugins.css">
+    <link rel="stylesheet" href="/assets/css/plugins/magnifying-popup.css">
+    <link rel="stylesheet" href="/assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+
+<body>
+
+
+		<slot />
+
+  <footer class="py-6 bg-white  ">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>© 2025 MedTech Ideathon</p>
+      <p>An initiative by IMA Palakkad & IMA Kerala State Branch I&E Committee</p>
+    </div>
+  </footer>
+
+    <script src="/assets/js/plugins/jquery.js" is:inline></script>
+    <script src="/assets/js/plugins/jquery-ui.js" is:inline></script>
+    <script src="/assets/js/vendor/waw.js" is:inline></script>
+    <script src="/assets/js/plugins/swiper.js" is:inline></script>
+    <script src="/assets/js/plugins/metismenu.js" is:inline></script>
+    <script src="/assets/js/plugins/jarallax.js" is:inline></script>
+    <script src="/assets/js/plugins/smooth-scroll.js" is:inline></script>
+    <script src="/assets/js/plugins/magnifying-popup.js" is:inline></script>
+    <script src="/assets/js/vendor/bootstrap.min.js" is:inline></script>
+    <!-- main js here -->
+    <script src="/assets/js/main.js" is:inline></script>
+</body>
+
+</html>
